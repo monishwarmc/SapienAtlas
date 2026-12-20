@@ -1,0 +1,10 @@
+.next/
+.venv/
+node_modules/
+.env*
+!.env.example
+*.tsbuildinfo
+*.blend1
+
+dist/
+shaders.json
